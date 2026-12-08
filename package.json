@@ -53,7 +53,7 @@
     "@vitest/ui": "^5.1.2",
     "eslint-plugin-better-tailwindcss": "^4.11.0",
     "lefthook": "^2.3.2",
-    "oxfmt": "^0.81.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
     "playwright": "^1.65.2",
