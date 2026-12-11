@@ -41,7 +41,7 @@
   },
   "devDependencies": {
     "@clerk/testing": "^2.3.17",
-    "@cloudflare/vite-plugin": "^1.72.1",
+    "@cloudflare/vite-plugin": "^1.72.2",
     "@dotenvx/dotenvx": "^2.38.2",
     "@playwright/test": "^1.66.0",
     "@types/node": "^26.6.12",
