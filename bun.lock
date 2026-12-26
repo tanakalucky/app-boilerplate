@@ -7,7 +7,7 @@
       "dependencies": {
         "@base-ui/react": "^1.10.0",
         "@clerk/react": "^6.22.4",
-        "@fontsource-variable/noto-sans": "^5.3.1",
+        "@fontsource-variable/noto-sans": "^6.0.0",
         "@tailwindcss/vite": "^4.3.5",
         "class-variance-authority": "^0.7.1",
         "clsx": "^2.1.1",
@@ -224,7 +224,7 @@
 
     "@floating-ui/utils": ["@floating-ui/utils@0.2.12", "", {}, "sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww=="],
 
-    "@fontsource-variable/noto-sans": ["@fontsource-variable/noto-sans@5.3.1", "", {}, "sha512-0gTcGz9cgdVkek5D/eg611+2tb+cksWMBU76i/FJZmBIUraTDUDJKRiyxWGneubCbOUY1aQURcNzvzMFJBvQug=="],
+    "@fontsource-variable/noto-sans": ["@fontsource-variable/noto-sans@6.0.0", "", {}, "sha512-fww9BuRXNVZvC0clVIkEo4wNAAuE0evMGOzm8/ZgETjBh0a1GUHLfImlFGvUlopL+6Fu6hGCr2i4dctNTB68DA=="],
 
     "@img/colour": ["@img/colour@1.1.0", "", {}, "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ=="],
 
